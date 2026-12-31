@@ -27,6 +27,10 @@ const shikiAdapter = createShikiAdapter<HighlighterGeneric<any, any>>({
         "markdown",
         "csv",
         "xml",
+        "clojure",
+        "scala",
+        "kotlin",
+        "rust"
       ],
       themes: ["github-dark", "github-light"],
     });
